@@ -1,0 +1,89 @@
+{
+  "linhasLidas": 574,
+  "pontosValidos": 574,
+  "ignoradas": [],
+  "coordsComoTexto": 307,
+  "numeroInvalido": [
+    5,
+    14,
+    29,
+    32,
+    38,
+    47,
+    48,
+    49,
+    54,
+    55,
+    59,
+    61,
+    63,
+    65,
+    70,
+    73,
+    74,
+    76,
+    81,
+    85,
+    87,
+    95,
+    96,
+    97,
+    98,
+    116,
+    117,
+    120,
+    121,
+    480,
+    514,
+    548
+  ],
+  "coordsCompartilhadas": {
+    "-22.99398,-43.36534": [
+      "p131",
+      "p149"
+    ],
+    "-23.61199,-46.67774": [
+      "p413",
+      "p414"
+    ],
+    "-23.609689,-46.667976": [
+      "p443",
+      "p575"
+    ],
+    "-23.524053,-46.548658": [
+      "p493",
+      "p563"
+    ],
+    "-23.586955,-46.682227": [
+      "p494",
+      "p498"
+    ],
+    "-23.570147,-46.646027": [
+      "p543",
+      "p566"
+    ]
+  },
+  "formatosPorCidade": {
+    "DUQUE DE CAXIAS": [
+      "PAINEL DE LED"
+    ],
+    "NOVA IGUAÇU": [
+      "PAINEL DE LED"
+    ],
+    "RIO DE JANEIRO": [
+      "RELÓGIOS",
+      "MUB DIGITAL",
+      "BANCAS DE JORNAL",
+      "VLT",
+      "PAINEL DE LED",
+      "TERMINAL GENTILEZA"
+    ],
+    "SÃO JOÃO DE MERITI": [
+      "PAINEL DE LED"
+    ],
+    "SÃO PAUO": [
+      "ABRIGO DE ÔNIBUS",
+      "RELÓGIO DE RUA"
+    ]
+  }
+}
