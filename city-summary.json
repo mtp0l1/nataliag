@@ -1,0 +1,63 @@
+{
+  "DUQUE DE CAXIAS": {
+    "uf": "RJ",
+    "totalPontos": 7,
+    "porFormato": {
+      "PAINEL DE LED": 7
+    },
+    "centro": [
+      -22.797163,
+      -43.293523
+    ]
+  },
+  "NOVA IGUAÇU": {
+    "uf": "RJ",
+    "totalPontos": 12,
+    "porFormato": {
+      "PAINEL DE LED": 12
+    },
+    "centro": [
+      -22.75704,
+      -43.455489
+    ]
+  },
+  "RIO DE JANEIRO": {
+    "uf": "RJ",
+    "totalPontos": 270,
+    "porFormato": {
+      "RELÓGIOS": 122,
+      "MUB DIGITAL": 64,
+      "BANCAS DE JORNAL": 62,
+      "VLT": 18,
+      "PAINEL DE LED": 3,
+      "TERMINAL GENTILEZA": 1
+    },
+    "centro": [
+      -22.961353,
+      -43.245785
+    ]
+  },
+  "SÃO JOÃO DE MERITI": {
+    "uf": "RJ",
+    "totalPontos": 2,
+    "porFormato": {
+      "PAINEL DE LED": 2
+    },
+    "centro": [
+      -22.789966,
+      -43.364838
+    ]
+  },
+  "SÃO PAUO": {
+    "uf": "SP",
+    "totalPontos": 283,
+    "porFormato": {
+      "ABRIGO DE ÔNIBUS": 183,
+      "RELÓGIO DE RUA": 100
+    },
+    "centro": [
+      -23.57127,
+      -46.663701
+    ]
+  }
+}

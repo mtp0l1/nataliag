@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa OOH por cidade</title>
+<link rel="stylesheet" href="styles.css">
+<script src="config.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <h1>Mapa OOH por cidade</h1>
+    <p id="subtitle" class="subtitle"></p>
+  </div>
+  <div class="export-buttons">
+    <button id="btn-csv" title="Baixar CSV com os pontos filtrados">⬇ CSV filtrado</button>
+    <button id="btn-geojson" title="Baixar GeoJSON com os pontos filtrados">⬇ GeoJSON filtrado</button>
+    <button id="btn-copy" title="Copiar resumo da seleção atual">⧉ Copiar resumo</button>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="control-group">
+    <label for="city-select">Cidade</label>
+    <select id="city-select"></select>
+  </div>
+  <div class="control-group grow">
+    <label>Formatos</label>
+    <div id="format-chips" class="chips"></div>
+  </div>
+  <div class="control-group">
+    <label for="search-input">Buscar endereço</label>
+    <input type="search" id="search-input" placeholder="ex.: Visconde de Pirajá">
+  </div>
+  <button id="btn-reset" class="btn-reset">Ver todos</button>
+</div>
+
+<div class="main">
+  <div id="map"></div>
+  <aside class="sidebar">
+    <div class="summary">
+      <h2 id="summary-title">Todas as cidades</h2>
+      <div class="counters" id="counters"></div>
+      <div id="format-counts" class="format-counts"></div>
+    </div>
+    <div class="legend">
+      <h3>Legenda</h3>
+      <div id="legend-items"></div>
+    </div>
+    <div class="point-list-wrap">
+      <h3 id="list-title">Pontos</h3>
+      <ul id="point-list" class="point-list"></ul>
+    </div>
+  </aside>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
